@@ -22,9 +22,9 @@ This project uses two datasets:
 
 ---
 
-## 🧱 Part A — Data Preparation
+## Part A — Data Preparation
 
-### 🔹 Data Overview
+### Data Overview
 
 | Dataset | Rows | Columns |
 |------|------|------|
@@ -35,12 +35,12 @@ This project uses two datasets:
 - No duplicate records
 - Data quality suitable for analysis
 
-### 🔹 Timestamp Alignment
+### Timestamp Alignment
 - Converted all timestamps to `datetime`
 - Aligned both datasets at **daily granularity**
 - Merged using inner join on `date`
 
-### 🔹 Key Metrics Created
+### Key Metrics Created
 - Daily PnL per trader
 - Win rate
 - Average trade size
@@ -51,21 +51,21 @@ This project uses two datasets:
 
 ---
 
-## 📊 Part B — Analysis & Insights
+## Part B — Analysis & Insights
 
-### ❓ Does performance differ between Fear vs Greed days?
+### Does performance differ between Fear vs Greed days?
 
 **Findings:**
 - Greed days show **higher average PnL**
 - Greed also leads to **higher drawdowns**
 - Fear days show **lower win rates and profitability**
 
-📌 *Interpretation:*  
+*Interpretation:*  
 Greed encourages risk-taking, increasing both profits and losses. Fear leads to cautious or panic-driven trading behavior.
 
 ---
 
-### ❓ Do traders change behavior based on sentiment?
+### Do traders change behavior based on sentiment?
 
 **Observed patterns:**
 - Trade frequency increases during Greed
@@ -73,12 +73,12 @@ Greed encourages risk-taking, increasing both profits and losses. Fear leads to 
 - Strong long bias during Greed
 - Reduced activity during Fear
 
-📌 *Interpretation:*  
+*Interpretation:*  
 Market sentiment directly impacts trader aggressiveness and directional bias.
 
 ---
 
-### ❓ Trader Segmentation
+### Trader Segmentation
 
 #### Segment 1: High vs Low Leverage Traders
 - High-leverage traders exhibit **higher volatility and drawdowns**
@@ -91,7 +91,7 @@ Market sentiment directly impacts trader aggressiveness and directional bias.
 
 ---
 
-## 🔍 Key Insights (Evidence-Backed)
+## Key Insights (Evidence-Backed)
 
 1. **Greed increases profitability but amplifies risk**
 2. **Trade frequency and position size rise during Greed**
@@ -101,9 +101,9 @@ Market sentiment directly impacts trader aggressiveness and directional bias.
 
 ---
 
-## 🎯 Part C — Actionable Strategy Recommendations
+## Part C — Actionable Strategy Recommendations
 
-### 🧠 Strategy 1: Sentiment-Adaptive Risk Control
+### Strategy 1: Sentiment-Adaptive Risk Control
 **Rule of Thumb:**  
 > During Greed days, reduce leverage and cap position sizes for high-leverage traders.
 
@@ -117,7 +117,7 @@ Market sentiment directly impacts trader aggressiveness and directional bias.
 
 ---
 
-### 🧠 Strategy 2: Selective Aggression During Fear
+### Strategy 2: Selective Aggression During Fear
 **Rule of Thumb:**  
 > During Fear days, allow increased trade frequency only for consistent, low-leverage traders.
 
@@ -131,9 +131,9 @@ Market sentiment directly impacts trader aggressiveness and directional bias.
 
 ---
 
-## ⭐ Bonus (Optional)
+## Bonus (Optional)
 
-### 🔮 Predictive Modeling
+### Predictive Modeling
 - Built a simple model to predict **next-day profitability bucket**
 - Features used:
   - Sentiment score
@@ -141,27 +141,27 @@ Market sentiment directly impacts trader aggressiveness and directional bias.
   - Average trade size
 - Focused on interpretability rather than complexity
 
-### 🧩 Trader Clustering
+### Trader Clustering
 - Clustered traders into behavioral archetypes:
   - Conservative & consistent
   - Aggressive & volatile
   - High-frequency traders
 - Enables segment-specific risk management
 
-### 📊 Dashboard
+### Dashboard
 - Lightweight **Streamlit dashboard** for interactive exploration
 - Visualizes sentiment, PnL, trade size, and directional bias
 
 ---
 
-## 🏁 Conclusion
+## Conclusion
 Market sentiment significantly influences trader behavior and performance.  
 Greed drives higher returns but increases risk, while Fear reduces activity and win rates.  
 Sentiment-aware, segment-specific strategies can improve risk-adjusted performance.
 
 ---
 
-## 🛠️ How to Run
+## How to Run
 
 ```bash
 pip install -r requirements.txt
