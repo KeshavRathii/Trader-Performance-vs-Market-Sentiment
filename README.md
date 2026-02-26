@@ -42,8 +42,10 @@ This project uses two datasets:
 
 ### Key Metrics Created
 - Daily PnL per trader
-- Win rate
+- Win rate per trader
 - Average trade size
+- Leverage Distribution (Proxy via Position Size)
+- Number of Trades Per Day
 - Trade frequency (per day)
 - Leverage proxy (trade size)
 - Long / Short ratio
